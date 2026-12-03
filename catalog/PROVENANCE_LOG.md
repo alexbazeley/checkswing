@@ -49009,3 +49009,4063 @@ Discarded **1** open state review-queue item(s) for `simpson-bob` reason~'city/s
 - **owners_failed**: `0`
 - **total_records_fetched**: `686`
 - **data_json_regenerated**: `False`
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `7df03b27`
+- **entity_slug**: `angelos-john-p`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `155`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-43-57Z__7df03b27.db`
+- **notes**: scanned=155
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `7a04bbce`
+- **entity_slug**: `attanasio-mark`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `77`
+- **confirmed_count**: `7`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-43-57Z__7a04bbce.db`
+- **notes**: scanned=77
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f3eabbbe`
+- **entity_slug**: `castellini-bob`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `50`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-43-57Z__f3eabbbe.db`
+- **notes**: scanned=50
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `36db4e4f`
+- **entity_slug**: `castellini-phil`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `50`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-43-57Z__36db4e4f.db`
+- **notes**: scanned=50
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ee19be27`
+- **entity_slug**: `cohen-steven`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `9583`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `138`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-43-57Z__ee19be27.db`
+- **notes**: scanned=9583
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `24c5b7e8`
+- **entity_slug**: `crane-jim`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `3730`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `24`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-43-58Z__24c5b7e8.db`
+- **notes**: scanned=3730
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `6b06ddb0`
+- **entity_slug**: `davis-ray`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `32012`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-43-58Z__6b06ddb0.db`
+- **notes**: scanned=32012
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `17891bae`
+- **entity_slug**: `dewitt-bill`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `78202`
+- **confirmed_count**: `2`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-43-59Z__17891bae.db`
+- **notes**: scanned=78202
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fb7f9b9d`
+- **entity_slug**: `dolan-paul`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `2369`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `20`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-03Z__fb7f9b9d.db`
+- **notes**: scanned=2369
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `1dd8da74`
+- **entity_slug**: `feliciano-jose`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `474`
+- **confirmed_count**: `5`
+- **probable_count**: `0`
+- **uncertain_count**: `5`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-03Z__1dd8da74.db`
+- **notes**: scanned=474
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `8c001820`
+- **entity_slug**: `fisher-john`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `11067`
+- **confirmed_count**: `282`
+- **probable_count**: `0`
+- **uncertain_count**: `144`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-03Z__8c001820.db`
+- **notes**: scanned=11067
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `82d25345`
+- **entity_slug**: `henry-john`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `40219`
+- **confirmed_count**: `2`
+- **probable_count**: `0`
+- **uncertain_count**: `131`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-04Z__82d25345.db`
+- **notes**: scanned=40219
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b79911dc`
+- **entity_slug**: `ilitch-chris`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `16`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-05Z__b79911dc.db`
+- **notes**: scanned=16
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `72d9761c`
+- **entity_slug**: `johnson-charles`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `59780`
+- **confirmed_count**: `35`
+- **probable_count**: `3`
+- **uncertain_count**: `165`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-06Z__72d9761c.db`
+- **notes**: scanned=59780
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f3671f57`
+- **entity_slug**: `johnson-greg`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `59780`
+- **confirmed_count**: `8`
+- **probable_count**: `0`
+- **uncertain_count**: `475`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-08Z__f3671f57.db`
+- **notes**: scanned=59780
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `89f6a009`
+- **entity_slug**: `kendrick-ken`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `30610`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-10Z__89f6a009.db`
+- **notes**: scanned=30610
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9022e406`
+- **entity_slug**: `lerner-mark`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `1057`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `28`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-13Z__9022e406.db`
+- **notes**: scanned=1057
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b56d7f95`
+- **entity_slug**: `malone-john`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `3335`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `9`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-13Z__b56d7f95.db`
+- **notes**: scanned=3335
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `38d85cbe`
+- **entity_slug**: `mcguirk-terry`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `23`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-13Z__38d85cbe.db`
+- **notes**: scanned=23
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `08216eee`
+- **entity_slug**: `middleton-john`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `1993`
+- **confirmed_count**: `1`
+- **probable_count**: `1`
+- **uncertain_count**: `14`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-13Z__08216eee.db`
+- **notes**: scanned=1993
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `34176c86`
+- **entity_slug**: `monfort-charlie`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `194`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-13Z__34176c86.db`
+- **notes**: scanned=194
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `530eeacd`
+- **entity_slug**: `monfort-dick`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `194`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-13Z__530eeacd.db`
+- **notes**: scanned=194
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f64cb465`
+- **entity_slug**: `moreno-arte`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `9487`
+- **confirmed_count**: `2`
+- **probable_count**: `0`
+- **uncertain_count**: `48`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-13Z__f64cb465.db`
+- **notes**: scanned=9487
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `bf17ade6`
+- **entity_slug**: `nutting-bob`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `133`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `39`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__bf17ade6.db`
+- **notes**: scanned=133
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ff5f6bd9`
+- **entity_slug**: `pohlad-joe`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `2`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__ff5f6bd9.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `e70a154d`
+- **entity_slug**: `pohlad-tom`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `2`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__e70a154d.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `4b5adcde`
+- **entity_slug**: `reinsdorf-jerry`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `3`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__4b5adcde.db`
+- **notes**: scanned=3
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `c97bb5b3`
+- **entity_slug**: `ricketts-laura`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `170`
+- **confirmed_count**: `3`
+- **probable_count**: `2`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__c97bb5b3.db`
+- **notes**: scanned=170
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0d080d57`
+- **entity_slug**: `ricketts-todd`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `170`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__0d080d57.db`
+- **notes**: scanned=170
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `676e0533`
+- **entity_slug**: `ricketts-tom`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `170`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__676e0533.db`
+- **notes**: scanned=170
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `5b2ea5f2`
+- **entity_slug**: `rubenstein-david`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `568`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `4`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__5b2ea5f2.db`
+- **notes**: scanned=568
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f3ea9ba5`
+- **entity_slug**: `seidler-john`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `109`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__f3ea9ba5.db`
+- **notes**: scanned=109
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b34976ab`
+- **entity_slug**: `sherman-bruce`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `4433`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__b34976ab.db`
+- **notes**: scanned=4433
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `58017d89`
+- **entity_slug**: `sherman-john`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `4433`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `76`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__58017d89.db`
+- **notes**: scanned=4433
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `83c2ab35`
+- **entity_slug**: `simpson-bob`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `6250`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__83c2ab35.db`
+- **notes**: scanned=6250
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `d30eef7f`
+- **entity_slug**: `stanton-john`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `1712`
+- **confirmed_count**: `2`
+- **probable_count**: `0`
+- **uncertain_count**: `62`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__d30eef7f.db`
+- **notes**: scanned=1712
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0ca01c73`
+- **entity_slug**: `steinbrenner-hal`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `20`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__0ca01c73.db`
+- **notes**: scanned=20
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `65ef7978`
+- **entity_slug**: `steinbrenner-hank`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `20`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__65ef7978.db`
+- **notes**: scanned=20
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `979ca06f`
+- **entity_slug**: `steinbrenner-jennifer`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `27`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__979ca06f.db`
+- **notes**: scanned=27
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `10709c75`
+- **entity_slug**: `steinbrenner-jessica`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `20`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__10709c75.db`
+- **notes**: scanned=20
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `033aac26`
+- **entity_slug**: `walter-mark`
+- **jurisdiction**: `CA`
+- **source**: `CAL-ACCESS`
+- **extract_label**: `dbwebexport.zip`
+- **records_scanned**: `7653`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-44-14Z__033aac26.db`
+- **notes**: scanned=7653
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a27ade4a`
+- **entity_slug**: `angelos-john-p`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `127`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-18Z__a27ade4a.db`
+- **notes**: scanned=127
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `de70053d`
+- **entity_slug**: `attanasio-mark`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `72`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-18Z__de70053d.db`
+- **notes**: scanned=72
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `e728f063`
+- **entity_slug**: `castellini-bob`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `25`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-18Z__e728f063.db`
+- **notes**: scanned=25
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `4996dcf6`
+- **entity_slug**: `castellini-phil`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `25`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-18Z__4996dcf6.db`
+- **notes**: scanned=25
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ed864937`
+- **entity_slug**: `cohen-steven`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `5384`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `158`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-18Z__ed864937.db`
+- **notes**: scanned=5384, skipped_no_date=66
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `288c9907`
+- **entity_slug**: `crane-jim`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `702`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-18Z__288c9907.db`
+- **notes**: scanned=702
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0c14c71b`
+- **entity_slug**: `davis-ray`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `19262`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-18Z__0c14c71b.db`
+- **notes**: scanned=19262
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0044e88e`
+- **entity_slug**: `dewitt-bill`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `67798`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-18Z__0044e88e.db`
+- **notes**: scanned=67798
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `50f244e4`
+- **entity_slug**: `dolan-paul`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `870`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-20Z__50f244e4.db`
+- **notes**: scanned=870
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `1b7d5e2d`
+- **entity_slug**: `feliciano-jose`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `103`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-20Z__1b7d5e2d.db`
+- **notes**: scanned=103, skipped_no_date=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `4faf5408`
+- **entity_slug**: `fisher-john`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `6667`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `27`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-20Z__4faf5408.db`
+- **notes**: scanned=6667, skipped_no_date=46
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fc6a5a3f`
+- **entity_slug**: `henry-john`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `39091`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `137`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-21Z__fc6a5a3f.db`
+- **notes**: scanned=39091, skipped_no_date=51
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `11c3a6b4`
+- **entity_slug**: `ilitch-chris`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `51`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-21Z__11c3a6b4.db`
+- **notes**: scanned=51
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fc117f78`
+- **entity_slug**: `johnson-charles`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `30857`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `55`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-21Z__fc117f78.db`
+- **notes**: scanned=30857, skipped_no_date=48
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `de5022d9`
+- **entity_slug**: `johnson-greg`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `30857`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `106`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-22Z__de5022d9.db`
+- **notes**: scanned=30857, skipped_no_date=38
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `467dbf20`
+- **entity_slug**: `kendrick-ken`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `32336`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-23Z__467dbf20.db`
+- **notes**: scanned=32336
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0ab0d87d`
+- **entity_slug**: `lerner-mark`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `276`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `6`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__0ab0d87d.db`
+- **notes**: scanned=276, skipped_no_date=12
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `15e19963`
+- **entity_slug**: `malone-john`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `2920`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `27`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__15e19963.db`
+- **notes**: scanned=2920, skipped_no_date=6
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2ce1de0b`
+- **entity_slug**: `mcguirk-terry`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `168`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__2ce1de0b.db`
+- **notes**: scanned=168
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `5d8e64c0`
+- **entity_slug**: `middleton-john`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `453`
+- **confirmed_count**: `7`
+- **probable_count**: `0`
+- **uncertain_count**: `5`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__5d8e64c0.db`
+- **notes**: scanned=453, skipped_no_date=16
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ba4c822c`
+- **entity_slug**: `monfort-charlie`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `107`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__ba4c822c.db`
+- **notes**: scanned=107
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `da24e826`
+- **entity_slug**: `monfort-dick`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `107`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__da24e826.db`
+- **notes**: scanned=107
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `6901a01d`
+- **entity_slug**: `moreno-arte`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `754`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__6901a01d.db`
+- **notes**: scanned=754
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `c08b3f6e`
+- **entity_slug**: `nutting-bob`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `36`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__c08b3f6e.db`
+- **notes**: scanned=36
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `c41ff77e`
+- **entity_slug**: `pohlad-joe`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `6`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__c41ff77e.db`
+- **notes**: scanned=6
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `5c59d670`
+- **entity_slug**: `pohlad-tom`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `6`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__5c59d670.db`
+- **notes**: scanned=6
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `4c3687c3`
+- **entity_slug**: `reinsdorf-jerry`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `3`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__4c3687c3.db`
+- **notes**: scanned=3
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2513a88b`
+- **entity_slug**: `ricketts-laura`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `156`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__2513a88b.db`
+- **notes**: scanned=156
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ebe34771`
+- **entity_slug**: `ricketts-todd`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `156`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__ebe34771.db`
+- **notes**: scanned=156
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `10088156`
+- **entity_slug**: `ricketts-tom`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `156`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__10088156.db`
+- **notes**: scanned=156
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `1caffdba`
+- **entity_slug**: `rubenstein-david`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `242`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__1caffdba.db`
+- **notes**: scanned=242, skipped_no_date=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b9296fdf`
+- **entity_slug**: `seidler-john`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `133`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__b9296fdf.db`
+- **notes**: scanned=133
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `14518079`
+- **entity_slug**: `sherman-bruce`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `2421`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__14518079.db`
+- **notes**: scanned=2421, skipped_no_date=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2cef31d6`
+- **entity_slug**: `sherman-john`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `2421`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__2cef31d6.db`
+- **notes**: scanned=2421
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `5393a3b6`
+- **entity_slug**: `simpson-bob`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `2943`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__5393a3b6.db`
+- **notes**: scanned=2943
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `bef734af`
+- **entity_slug**: `stanton-john`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `542`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__bef734af.db`
+- **notes**: scanned=542, skipped_no_date=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `392a0963`
+- **entity_slug**: `walter-mark`
+- **jurisdiction**: `PA`
+- **source**: `PA-DOS`
+- **extract_label**: `pa`
+- **records_scanned**: `4497`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `83`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-46-24Z__392a0963.db`
+- **notes**: scanned=4497, skipped_no_date=44
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ce0f9de7`
+- **entity_slug**: `angelos-john-p`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `351`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-52-55Z__ce0f9de7.db`
+- **notes**: scanned=351
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `93eb3c8c`
+- **entity_slug**: `attanasio-mark`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `28`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-52-55Z__93eb3c8c.db`
+- **notes**: scanned=28
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `55d3b2cc`
+- **entity_slug**: `castellini-bob`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `8`
+- **confirmed_count**: `0`
+- **probable_count**: `1`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-52-55Z__55d3b2cc.db`
+- **notes**: scanned=8
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `20c75923`
+- **entity_slug**: `castellini-phil`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `8`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-52-55Z__20c75923.db`
+- **notes**: scanned=8
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `e1926e0f`
+- **entity_slug**: `cohen-steven`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `14146`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `300`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-52-55Z__e1926e0f.db`
+- **notes**: scanned=14146
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `74678841`
+- **entity_slug**: `crane-jim`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `6463`
+- **confirmed_count**: `11`
+- **probable_count**: `3`
+- **uncertain_count**: `30`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-52-56Z__74678841.db`
+- **notes**: scanned=6463
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `054bd246`
+- **entity_slug**: `davis-ray`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `133958`
+- **confirmed_count**: `58`
+- **probable_count**: `8`
+- **uncertain_count**: `183`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-52-56Z__054bd246.db`
+- **notes**: scanned=133958
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9204d4a0`
+- **entity_slug**: `dewitt-bill`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `121252`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-01Z__9204d4a0.db`
+- **notes**: scanned=121252
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `17c1a5de`
+- **entity_slug**: `dolan-paul`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `2527`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `21`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-07Z__17c1a5de.db`
+- **notes**: scanned=2527
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b1208e63`
+- **entity_slug**: `feliciano-jose`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `418`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `13`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-07Z__b1208e63.db`
+- **notes**: scanned=418
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `c1563290`
+- **entity_slug**: `fisher-john`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `28120`
+- **confirmed_count**: `1`
+- **probable_count**: `1`
+- **uncertain_count**: `495`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-07Z__c1563290.db`
+- **notes**: scanned=28120
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `6fde5cb3`
+- **entity_slug**: `henry-john`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `73224`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `717`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-08Z__6fde5cb3.db`
+- **notes**: scanned=73224
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `e03c3bb5`
+- **entity_slug**: `ilitch-chris`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `4`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-11Z__e03c3bb5.db`
+- **notes**: scanned=4
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `33c35c59`
+- **entity_slug**: `johnson-charles`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `191281`
+- **confirmed_count**: `4`
+- **probable_count**: `3`
+- **uncertain_count**: `1796`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-12Z__33c35c59.db`
+- **notes**: scanned=191281
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fe9ee5d3`
+- **entity_slug**: `johnson-greg`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `191281`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `806`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-19Z__fe9ee5d3.db`
+- **notes**: scanned=191281
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fe5b1fd3`
+- **entity_slug**: `kendrick-ken`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `37757`
+- **confirmed_count**: `1`
+- **probable_count**: `1`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-27Z__fe5b1fd3.db`
+- **notes**: scanned=37757
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `333e3180`
+- **entity_slug**: `lerner-mark`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `1264`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `9`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-31Z__333e3180.db`
+- **notes**: scanned=1264
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fda5532d`
+- **entity_slug**: `malone-john`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `15830`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `46`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-31Z__fda5532d.db`
+- **notes**: scanned=15830
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `4a840b70`
+- **entity_slug**: `mcguirk-terry`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `83`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-32Z__4a840b70.db`
+- **notes**: scanned=83
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `211b73cc`
+- **entity_slug**: `middleton-john`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `6705`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `185`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-32Z__211b73cc.db`
+- **notes**: scanned=6705
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `742fe63a`
+- **entity_slug**: `monfort-charlie`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `163`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-32Z__742fe63a.db`
+- **notes**: scanned=163
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `e097468d`
+- **entity_slug**: `monfort-dick`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `163`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-32Z__e097468d.db`
+- **notes**: scanned=163
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `07146d16`
+- **entity_slug**: `moreno-arte`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `24565`
+- **confirmed_count**: `0`
+- **probable_count**: `1`
+- **uncertain_count**: `182`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-32Z__07146d16.db`
+- **notes**: scanned=24565
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `38b25003`
+- **entity_slug**: `nutting-bob`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `210`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `18`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__38b25003.db`
+- **notes**: scanned=210
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `3988cbec`
+- **entity_slug**: `pohlad-joe`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `12`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__3988cbec.db`
+- **notes**: scanned=12
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a7421d8c`
+- **entity_slug**: `pohlad-tom`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `12`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__a7421d8c.db`
+- **notes**: scanned=12
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2d740bc2`
+- **entity_slug**: `reinsdorf-jerry`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `4`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__2d740bc2.db`
+- **notes**: scanned=4
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a577eb40`
+- **entity_slug**: `ricketts-laura`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `1760`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `6`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__a577eb40.db`
+- **notes**: scanned=1760
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `edab343f`
+- **entity_slug**: `ricketts-todd`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `1760`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__edab343f.db`
+- **notes**: scanned=1760
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ab271ac6`
+- **entity_slug**: `ricketts-tom`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `1760`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__ab271ac6.db`
+- **notes**: scanned=1760
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `5ff4438d`
+- **entity_slug**: `rubenstein-david`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `826`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `19`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__5ff4438d.db`
+- **notes**: scanned=826
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `278cbb10`
+- **entity_slug**: `seidler-john`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `432`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__278cbb10.db`
+- **notes**: scanned=432
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `eb298fdc`
+- **entity_slug**: `sherman-bruce`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `10329`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `9`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__eb298fdc.db`
+- **notes**: scanned=10329
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `87ebd0ea`
+- **entity_slug**: `sherman-john`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `10329`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `78`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-33Z__87ebd0ea.db`
+- **notes**: scanned=10329
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2409ed6d`
+- **entity_slug**: `simpson-bob`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `20997`
+- **confirmed_count**: `1`
+- **probable_count**: `1`
+- **uncertain_count**: `5`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-34Z__2409ed6d.db`
+- **notes**: scanned=20997
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `72e64010`
+- **entity_slug**: `stanton-john`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `2586`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `6`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-34Z__72e64010.db`
+- **notes**: scanned=2586
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `65a6ec77`
+- **entity_slug**: `steinbrenner-hal`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `5`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-34Z__65a6ec77.db`
+- **notes**: scanned=5
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `49d61f3b`
+- **entity_slug**: `steinbrenner-hank`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `5`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-34Z__49d61f3b.db`
+- **notes**: scanned=5
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f71be8a3`
+- **entity_slug**: `steinbrenner-jennifer`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `72`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-34Z__f71be8a3.db`
+- **notes**: scanned=72
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `32253ac1`
+- **entity_slug**: `steinbrenner-jessica`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `5`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-34Z__32253ac1.db`
+- **notes**: scanned=5
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b3194778`
+- **entity_slug**: `walter-mark`
+- **jurisdiction**: `TX`
+- **source**: `TEC`
+- **extract_label**: `TEC_CF_CSV.zip`
+- **records_scanned**: `18456`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `5`
+- **snapshot_path**: `data/snapshots/2026-12-03T14-53-34Z__b3194778.db`
+- **notes**: scanned=18456
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f5e1c1e0`
+- **entity_slug**: `cohen-steven`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `6`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `6`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__f5e1c1e0.db`
+- **notes**: scanned=6
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `28d0bc15`
+- **entity_slug**: `crane-jim`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `3`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__28d0bc15.db`
+- **notes**: scanned=3
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `39562b8a`
+- **entity_slug**: `davis-ray`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `3`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__39562b8a.db`
+- **notes**: scanned=3
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `70656084`
+- **entity_slug**: `dewitt-bill`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `7`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__70656084.db`
+- **notes**: scanned=7
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `c7921226`
+- **entity_slug**: `dolan-paul`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `5`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `5`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__c7921226.db`
+- **notes**: scanned=5
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `d07a60ae`
+- **entity_slug**: `fisher-john`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `18`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `18`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__d07a60ae.db`
+- **notes**: scanned=18
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fa6c3f48`
+- **entity_slug**: `henry-john`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `40`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `40`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__fa6c3f48.db`
+- **notes**: scanned=40
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fa977ef0`
+- **entity_slug**: `johnson-charles`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `90`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `65`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__fa977ef0.db`
+- **notes**: scanned=90
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `806d5948`
+- **entity_slug**: `johnson-greg`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `359`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `358`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__806d5948.db`
+- **notes**: scanned=359
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `4d28135c`
+- **entity_slug**: `kendrick-ken`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `5`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__4d28135c.db`
+- **notes**: scanned=5
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `daf5392e`
+- **entity_slug**: `lerner-mark`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `3`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__daf5392e.db`
+- **notes**: scanned=3
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `73e0da51`
+- **entity_slug**: `malone-john`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `5`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `4`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__73e0da51.db`
+- **notes**: scanned=5
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `d97e9744`
+- **entity_slug**: `middleton-john`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `6`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `6`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__d97e9744.db`
+- **notes**: scanned=6
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a29c2aaa`
+- **entity_slug**: `ricketts-laura`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `5`
+- **confirmed_count**: `2`
+- **probable_count**: `3`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__a29c2aaa.db`
+- **notes**: scanned=5
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `21f071df`
+- **entity_slug**: `rubenstein-david`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `8`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `8`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__21f071df.db`
+- **notes**: scanned=8
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `626c8620`
+- **entity_slug**: `sherman-bruce`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `52`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `52`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__626c8620.db`
+- **notes**: scanned=52
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `e201f6ff`
+- **entity_slug**: `sherman-john`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `93`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `93`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__e201f6ff.db`
+- **notes**: scanned=93
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `50a3a687`
+- **entity_slug**: `simpson-bob`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `3`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__50a3a687.db`
+- **notes**: scanned=3
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `3303842d`
+- **entity_slug**: `stanton-john`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `400`
+- **confirmed_count**: `197`
+- **probable_count**: `9`
+- **uncertain_count**: `192`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__3303842d.db`
+- **notes**: scanned=400
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f655fd20`
+- **entity_slug**: `walter-mark`
+- **jurisdiction**: `WA`
+- **source**: `WA-PDC`
+- **extract_label**: `https://data.wa.gov/resource/kv7h-kjye.json`
+- **records_scanned**: `10`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `10`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-07-50Z__f655fd20.db`
+- **notes**: scanned=10
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `173f1032`
+- **entity_slug**: `angelos-john-p`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `17`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__173f1032.db`
+- **notes**: scanned=17
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `64fb6964`
+- **entity_slug**: `attanasio-mark`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__64fb6964.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `bbda1114`
+- **entity_slug**: `cohen-steven`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `613`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `20`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__bbda1114.db`
+- **notes**: scanned=613
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b180fc2d`
+- **entity_slug**: `crane-jim`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `165`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__b180fc2d.db`
+- **notes**: scanned=165
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `eec872d8`
+- **entity_slug**: `davis-ray`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `2618`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__eec872d8.db`
+- **notes**: scanned=2618
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2a90dd7d`
+- **entity_slug**: `dewitt-bill`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `796`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__2a90dd7d.db`
+- **notes**: scanned=796
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `3df5eacc`
+- **entity_slug**: `dolan-paul`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `150`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__3df5eacc.db`
+- **notes**: scanned=150
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `d0521501`
+- **entity_slug**: `feliciano-jose`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `47`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__d0521501.db`
+- **notes**: scanned=47
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `890aeff7`
+- **entity_slug**: `fisher-john`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `599`
+- **confirmed_count**: `2`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__890aeff7.db`
+- **notes**: scanned=599
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `4348eecc`
+- **entity_slug**: `henry-john`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `1240`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `8`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__4348eecc.db`
+- **notes**: scanned=1240
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a0a0c2cf`
+- **entity_slug**: `johnson-charles`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `3896`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `48`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__a0a0c2cf.db`
+- **notes**: scanned=3896
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `bc7ec573`
+- **entity_slug**: `johnson-greg`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `3896`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `18`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-16Z__bc7ec573.db`
+- **notes**: scanned=3896
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `e545c2a2`
+- **entity_slug**: `kendrick-ken`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `301`
+- **confirmed_count**: `1`
+- **probable_count**: `1`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__e545c2a2.db`
+- **notes**: scanned=301
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `3457116f`
+- **entity_slug**: `lerner-mark`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `23`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__3457116f.db`
+- **notes**: scanned=23
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fc30b84a`
+- **entity_slug**: `malone-john`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `402`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__fc30b84a.db`
+- **notes**: scanned=402
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a55d2835`
+- **entity_slug**: `mcguirk-terry`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `12`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__a55d2835.db`
+- **notes**: scanned=12
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `af4a5fc4`
+- **entity_slug**: `middleton-john`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `279`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__af4a5fc4.db`
+- **notes**: scanned=279
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `4d9fbab4`
+- **entity_slug**: `monfort-charlie`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `10`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__4d9fbab4.db`
+- **notes**: scanned=10
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `079fae53`
+- **entity_slug**: `monfort-dick`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `10`
+- **confirmed_count**: `0`
+- **probable_count**: `1`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__079fae53.db`
+- **notes**: scanned=10
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b91a6a3b`
+- **entity_slug**: `moreno-arte`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `201`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__b91a6a3b.db`
+- **notes**: scanned=201
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `021f0403`
+- **entity_slug**: `nutting-bob`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `16`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__021f0403.db`
+- **notes**: scanned=16
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `6601fa17`
+- **entity_slug**: `pohlad-joe`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__6601fa17.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9b52ca0c`
+- **entity_slug**: `pohlad-tom`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__9b52ca0c.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b371af8c`
+- **entity_slug**: `ricketts-laura`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `21`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__b371af8c.db`
+- **notes**: scanned=21
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `37389cab`
+- **entity_slug**: `ricketts-todd`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `21`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__37389cab.db`
+- **notes**: scanned=21
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `6b61a08c`
+- **entity_slug**: `ricketts-tom`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `21`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__6b61a08c.db`
+- **notes**: scanned=21
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `c99f4a7a`
+- **entity_slug**: `rubenstein-david`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `45`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__c99f4a7a.db`
+- **notes**: scanned=45
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `45aa7757`
+- **entity_slug**: `seidler-john`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `32`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__45aa7757.db`
+- **notes**: scanned=32
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `85ceb859`
+- **entity_slug**: `sherman-bruce`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `246`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__85ceb859.db`
+- **notes**: scanned=246
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9f83c828`
+- **entity_slug**: `sherman-john`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `246`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__9f83c828.db`
+- **notes**: scanned=246
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2d9dcac1`
+- **entity_slug**: `simpson-bob`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `418`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__2d9dcac1.db`
+- **notes**: scanned=418
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a205d2dd`
+- **entity_slug**: `stanton-john`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `52`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__a205d2dd.db`
+- **notes**: scanned=52
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2f920c87`
+- **entity_slug**: `steinbrenner-hal`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__2f920c87.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `63ca55fe`
+- **entity_slug**: `steinbrenner-hank`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__63ca55fe.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `5f181c9e`
+- **entity_slug**: `steinbrenner-jennifer`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__5f181c9e.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `6af7c16b`
+- **entity_slug**: `steinbrenner-jessica`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__6af7c16b.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `711b15c1`
+- **entity_slug**: `walter-mark`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `335`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__711b15c1.db`
+- **notes**: scanned=335
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `5af44fbc`
+- **entity_slug**: `zalupski-patrick`
+- **jurisdiction**: `CO`
+- **source**: `CO-TRACER`
+- **extract_label**: `co`
+- **records_scanned**: `1`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-08-17Z__5af44fbc.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `e5eacea1`
+- **entity_slug**: `castellini-bob`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `19`
+- **confirmed_count**: `6`
+- **probable_count**: `0`
+- **uncertain_count**: `13`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__e5eacea1.db`
+- **notes**: scanned=19
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0559eee0`
+- **entity_slug**: `cohen-steven`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__0559eee0.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `50d647c9`
+- **entity_slug**: `crane-jim`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `37`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `10`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__50d647c9.db`
+- **notes**: scanned=37
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `3fff84e6`
+- **entity_slug**: `davis-ray`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `72`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__3fff84e6.db`
+- **notes**: scanned=72
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `bc705f4f`
+- **entity_slug**: `dewitt-bill`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `4`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__bc705f4f.db`
+- **notes**: scanned=4
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `96cc7cc6`
+- **entity_slug**: `dolan-paul`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `2`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__96cc7cc6.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b1e69925`
+- **entity_slug**: `kendrick-ken`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `91`
+- **confirmed_count**: `84`
+- **probable_count**: `6`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__b1e69925.db`
+- **notes**: scanned=91
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `7229f12d`
+- **entity_slug**: `lerner-mark`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `2`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__7229f12d.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b9456fc4`
+- **entity_slug**: `malone-john`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `37`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `37`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__b9456fc4.db`
+- **notes**: scanned=37
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `63469d17`
+- **entity_slug**: `middleton-john`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `43`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `42`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__63469d17.db`
+- **notes**: scanned=43
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `010703fe`
+- **entity_slug**: `monfort-charlie`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__010703fe.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9581af28`
+- **entity_slug**: `moreno-arte`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `31`
+- **confirmed_count**: `9`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__9581af28.db`
+- **notes**: scanned=31
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `093567cf`
+- **entity_slug**: `reinsdorf-jerry`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `11`
+- **confirmed_count**: `11`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__093567cf.db`
+- **notes**: scanned=11
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `65b653ae`
+- **entity_slug**: `ricketts-laura`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `2`
+- **confirmed_count**: `0`
+- **probable_count**: `2`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__65b653ae.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `78ee84ce`
+- **entity_slug**: `ricketts-todd`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `2`
+- **confirmed_count**: `2`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__78ee84ce.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `94febc59`
+- **entity_slug**: `rubenstein-david`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `2`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__94febc59.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `21b5b0ee`
+- **entity_slug**: `sherman-bruce`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `13`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `13`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__21b5b0ee.db`
+- **notes**: scanned=13
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `691bcde2`
+- **entity_slug**: `sherman-john`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `10`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__691bcde2.db`
+- **notes**: scanned=10
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `dd249e62`
+- **entity_slug**: `simpson-bob`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `2`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__dd249e62.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `5c266f0a`
+- **entity_slug**: `stanton-john`
+- **jurisdiction**: `AZ`
+- **source**: `AZ-SOS`
+- **extract_label**: `https://seethemoney.az.gov/Reporting/GetNEWDetailedTableData (Page=80, Individuals)`
+- **records_scanned**: `71`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `13`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-19-26Z__5c266f0a.db`
+- **notes**: scanned=71
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `290db2af`
+- **entity_slug**: `angelos-john-p`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `15`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__290db2af.db`
+- **notes**: scanned=15
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `72737b78`
+- **entity_slug**: `cohen-steven`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `284`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__72737b78.db`
+- **notes**: scanned=284
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `3d8dad1f`
+- **entity_slug**: `crane-jim`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `59`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__3d8dad1f.db`
+- **notes**: scanned=59
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a2b40b3c`
+- **entity_slug**: `davis-ray`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `1490`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__a2b40b3c.db`
+- **notes**: scanned=1490
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `c9edd439`
+- **entity_slug**: `dewitt-bill`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `374`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__c9edd439.db`
+- **notes**: scanned=374
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9d74f040`
+- **entity_slug**: `dolan-paul`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `239`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__9d74f040.db`
+- **notes**: scanned=239
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `abe33d80`
+- **entity_slug**: `feliciano-jose`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `1`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__abe33d80.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ab76874f`
+- **entity_slug**: `fisher-john`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `322`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__ab76874f.db`
+- **notes**: scanned=322
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9388f391`
+- **entity_slug**: `henry-john`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `1095`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__9388f391.db`
+- **notes**: scanned=1095
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `3d03070a`
+- **entity_slug**: `ilitch-chris`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__3d03070a.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fd8840f4`
+- **entity_slug**: `johnson-charles`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `6716`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `6`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__fd8840f4.db`
+- **notes**: scanned=6716
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `1aef7fc5`
+- **entity_slug**: `johnson-greg`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `6716`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `29`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__1aef7fc5.db`
+- **notes**: scanned=6716
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `94e49fc6`
+- **entity_slug**: `kendrick-ken`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `9`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__94e49fc6.db`
+- **notes**: scanned=9
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `18eec9af`
+- **entity_slug**: `lerner-mark`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `34`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__18eec9af.db`
+- **notes**: scanned=34
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a64a0830`
+- **entity_slug**: `malone-john`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `254`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__a64a0830.db`
+- **notes**: scanned=254
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `cdcc68e7`
+- **entity_slug**: `middleton-john`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `64`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-14Z__cdcc68e7.db`
+- **notes**: scanned=64
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `93302d9f`
+- **entity_slug**: `moreno-arte`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `11`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__93302d9f.db`
+- **notes**: scanned=11
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `8145df5d`
+- **entity_slug**: `nutting-bob`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `3`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__8145df5d.db`
+- **notes**: scanned=3
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f61aeb41`
+- **entity_slug**: `pohlad-joe`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `188`
+- **confirmed_count**: `13`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__f61aeb41.db`
+- **notes**: scanned=188
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ec7db606`
+- **entity_slug**: `pohlad-tom`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `188`
+- **confirmed_count**: `6`
+- **probable_count**: `2`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__ec7db606.db`
+- **notes**: scanned=188
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9cdc658c`
+- **entity_slug**: `ricketts-laura`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__9cdc658c.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `35cf899f`
+- **entity_slug**: `ricketts-todd`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__35cf899f.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `1339781e`
+- **entity_slug**: `ricketts-tom`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__1339781e.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b025a553`
+- **entity_slug**: `rubenstein-david`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `5`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__b025a553.db`
+- **notes**: scanned=5
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `746da30b`
+- **entity_slug**: `sherman-bruce`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `215`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__746da30b.db`
+- **notes**: scanned=215
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `69e80ec6`
+- **entity_slug**: `sherman-john`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `215`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__69e80ec6.db`
+- **notes**: scanned=215
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `77f1cdb0`
+- **entity_slug**: `simpson-bob`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `129`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__77f1cdb0.db`
+- **notes**: scanned=129
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ffb5c209`
+- **entity_slug**: `stanton-john`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `85`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__ffb5c209.db`
+- **notes**: scanned=85
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `d2955997`
+- **entity_slug**: `steinbrenner-hal`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `35`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__d2955997.db`
+- **notes**: scanned=35
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9f99acef`
+- **entity_slug**: `steinbrenner-hank`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `35`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__9f99acef.db`
+- **notes**: scanned=35
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `15bb1aa2`
+- **entity_slug**: `steinbrenner-jennifer`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `35`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__15bb1aa2.db`
+- **notes**: scanned=35
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a15dbeaa`
+- **entity_slug**: `steinbrenner-jessica`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `35`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__a15dbeaa.db`
+- **notes**: scanned=35
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0bcf31e7`
+- **entity_slug**: `walter-mark`
+- **jurisdiction**: `MN`
+- **source**: `MN-CFB`
+- **extract_label**: `mn`
+- **records_scanned**: `449`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-20-15Z__0bcf31e7.db`
+- **notes**: scanned=449
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `8c1c1ace`
+- **entity_slug**: `angelos-john-p`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `34`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__8c1c1ace.db`
+- **notes**: scanned=34
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `89d1fd2e`
+- **entity_slug**: `attanasio-mark`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `22`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__89d1fd2e.db`
+- **notes**: scanned=22
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `97a15c1e`
+- **entity_slug**: `castellini-bob`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `4`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__97a15c1e.db`
+- **notes**: scanned=4
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `504015d0`
+- **entity_slug**: `castellini-phil`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `4`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__504015d0.db`
+- **notes**: scanned=4
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `39ae3936`
+- **entity_slug**: `cohen-steven`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `4785`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `103`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__39ae3936.db`
+- **notes**: scanned=4785
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `efb9e132`
+- **entity_slug**: `crane-jim`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `1065`
+- **confirmed_count**: `0`
+- **probable_count**: `1`
+- **uncertain_count**: `44`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__efb9e132.db`
+- **notes**: scanned=1065
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `6d1d01ca`
+- **entity_slug**: `davis-ray`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `4581`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__6d1d01ca.db`
+- **notes**: scanned=4581
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `292c0f78`
+- **entity_slug**: `dewitt-bill`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `463`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__292c0f78.db`
+- **notes**: scanned=463
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `807dabb3`
+- **entity_slug**: `dolan-paul`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `675`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__807dabb3.db`
+- **notes**: scanned=675
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `138a8c43`
+- **entity_slug**: `feliciano-jose`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `124`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__138a8c43.db`
+- **notes**: scanned=124
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `da9a986f`
+- **entity_slug**: `ilitch-chris`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__da9a986f.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `901651f6`
+- **entity_slug**: `johnson-charles`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `4503`
+- **confirmed_count**: `0`
+- **probable_count**: `4`
+- **uncertain_count**: `69`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__901651f6.db`
+- **notes**: scanned=4503
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `74084e5e`
+- **entity_slug**: `johnson-greg`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `4503`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__74084e5e.db`
+- **notes**: scanned=4503
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `330c83f5`
+- **entity_slug**: `kendrick-ken`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `419`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__330c83f5.db`
+- **notes**: scanned=419
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2f5dd221`
+- **entity_slug**: `lerner-mark`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `790`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `4`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__2f5dd221.db`
+- **notes**: scanned=790
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b6bec669`
+- **entity_slug**: `malone-john`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `1415`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `13`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__b6bec669.db`
+- **notes**: scanned=1415
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ed9af8e7`
+- **entity_slug**: `mcguirk-terry`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `205`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__ed9af8e7.db`
+- **notes**: scanned=205
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `8f2f5332`
+- **entity_slug**: `middleton-john`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `473`
+- **confirmed_count**: `0`
+- **probable_count**: `1`
+- **uncertain_count**: `26`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__8f2f5332.db`
+- **notes**: scanned=473
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `cda411ff`
+- **entity_slug**: `monfort-charlie`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `41`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__cda411ff.db`
+- **notes**: scanned=41
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `22e937bd`
+- **entity_slug**: `monfort-dick`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `41`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__22e937bd.db`
+- **notes**: scanned=41
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `3961a892`
+- **entity_slug**: `moreno-arte`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `516`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__3961a892.db`
+- **notes**: scanned=516
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `30ad32c8`
+- **entity_slug**: `nutting-bob`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `28`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `6`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__30ad32c8.db`
+- **notes**: scanned=28
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `126ce4e7`
+- **entity_slug**: `ricketts-laura`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `116`
+- **confirmed_count**: `0`
+- **probable_count**: `2`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__126ce4e7.db`
+- **notes**: scanned=116
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `85f02ccd`
+- **entity_slug**: `ricketts-todd`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `116`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__85f02ccd.db`
+- **notes**: scanned=116
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `42879039`
+- **entity_slug**: `ricketts-tom`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `116`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__42879039.db`
+- **notes**: scanned=116
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f5cfe680`
+- **entity_slug**: `rubenstein-david`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `850`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__f5cfe680.db`
+- **notes**: scanned=850
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `6c68fe5a`
+- **entity_slug**: `seidler-john`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `53`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__6c68fe5a.db`
+- **notes**: scanned=53
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `a6833c61`
+- **entity_slug**: `sherman-bruce`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `1633`
+- **confirmed_count**: `3`
+- **probable_count**: `1`
+- **uncertain_count**: `6`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__a6833c61.db`
+- **notes**: scanned=1633
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b08d1bf4`
+- **entity_slug**: `sherman-john`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `1633`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `11`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-48Z__b08d1bf4.db`
+- **notes**: scanned=1633
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `34e00631`
+- **entity_slug**: `simpson-bob`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `1889`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-49Z__34e00631.db`
+- **notes**: scanned=1889
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `592aef6d`
+- **entity_slug**: `stanton-john`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `690`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `50`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-49Z__592aef6d.db`
+- **notes**: scanned=690
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `bd268aeb`
+- **entity_slug**: `steinbrenner-hal`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `46`
+- **confirmed_count**: `2`
+- **probable_count**: `2`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-49Z__bd268aeb.db`
+- **notes**: scanned=46
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0ef69c81`
+- **entity_slug**: `steinbrenner-hank`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `46`
+- **confirmed_count**: `0`
+- **probable_count**: `1`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-49Z__0ef69c81.db`
+- **notes**: scanned=46
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `460d6540`
+- **entity_slug**: `steinbrenner-jennifer`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `132`
+- **confirmed_count**: `1`
+- **probable_count**: `0`
+- **uncertain_count**: `20`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-49Z__460d6540.db`
+- **notes**: scanned=132
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `40dde0aa`
+- **entity_slug**: `steinbrenner-jessica`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `46`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-49Z__40dde0aa.db`
+- **notes**: scanned=46
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b50f1047`
+- **entity_slug**: `walter-mark`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `2753`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-49Z__b50f1047.db`
+- **notes**: scanned=2753
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0a4119eb`
+- **entity_slug**: `zalupski-patrick`
+- **jurisdiction**: `FL`
+- **source**: `FL-DOE`
+- **extract_label**: `https://dos.elections.myflorida.com/campaign-finance/contributions/`
+- **records_scanned**: `7`
+- **confirmed_count**: `4`
+- **probable_count**: `1`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-21-49Z__0a4119eb.db`
+- **notes**: scanned=7
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `11d577ce`
+- **entity_slug**: `attanasio-mark`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `2`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `2`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__11d577ce.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `9e79aa50`
+- **entity_slug**: `cohen-steven`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `608`
+- **confirmed_count**: `48`
+- **probable_count**: `0`
+- **uncertain_count**: `559`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__9e79aa50.db`
+- **notes**: scanned=608
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `d437209c`
+- **entity_slug**: `crane-jim`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `36`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `36`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__d437209c.db`
+- **notes**: scanned=36
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `591a1ee7`
+- **entity_slug**: `davis-ray`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `8`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `8`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__591a1ee7.db`
+- **notes**: scanned=8
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `b4ad8157`
+- **entity_slug**: `dewitt-bill`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `117`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__b4ad8157.db`
+- **notes**: scanned=117
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `fe3e300e`
+- **entity_slug**: `dolan-paul`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `105`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `105`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__fe3e300e.db`
+- **notes**: scanned=105
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `25678b2b`
+- **entity_slug**: `feliciano-jose`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `23`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `22`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__25678b2b.db`
+- **notes**: scanned=23
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `0f45868a`
+- **entity_slug**: `henry-john`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `62`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `61`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__0f45868a.db`
+- **notes**: scanned=62
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `c868d3bd`
+- **entity_slug**: `johnson-charles`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `132`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `99`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__c868d3bd.db`
+- **notes**: scanned=132
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `6dc09c5d`
+- **entity_slug**: `johnson-greg`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `434`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `434`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__6dc09c5d.db`
+- **notes**: scanned=434
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `cdf8ea25`
+- **entity_slug**: `kendrick-ken`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `2`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `0`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__cdf8ea25.db`
+- **notes**: scanned=2
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `76314086`
+- **entity_slug**: `lerner-mark`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `14`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `14`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__76314086.db`
+- **notes**: scanned=14
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `c42816f0`
+- **entity_slug**: `malone-john`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `21`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `21`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__c42816f0.db`
+- **notes**: scanned=21
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `2ae36f8f`
+- **entity_slug**: `middleton-john`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `104`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `104`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__2ae36f8f.db`
+- **notes**: scanned=104
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `3402d8c3`
+- **entity_slug**: `nutting-bob`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `4`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `4`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__3402d8c3.db`
+- **notes**: scanned=4
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `204a88bc`
+- **entity_slug**: `ricketts-laura`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `18`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `18`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__204a88bc.db`
+- **notes**: scanned=18
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `e75adfbd`
+- **entity_slug**: `rubenstein-david`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `15`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `15`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__e75adfbd.db`
+- **notes**: scanned=15
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `8973b271`
+- **entity_slug**: `sherman-bruce`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `77`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `77`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__8973b271.db`
+- **notes**: scanned=77
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `4ad587c5`
+- **entity_slug**: `sherman-john`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `72`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `72`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__4ad587c5.db`
+- **notes**: scanned=72
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ec5b9855`
+- **entity_slug**: `simpson-bob`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `1`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `1`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__ec5b9855.db`
+- **notes**: scanned=1
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `f1d6709a`
+- **entity_slug**: `stanton-john`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `22`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `22`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__f1d6709a.db`
+- **notes**: scanned=22
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `ab2d856b`
+- **entity_slug**: `steinbrenner-hal`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `3`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `3`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__ab2d856b.db`
+- **notes**: scanned=3
+
+### 2026-12-03 — STATE_INGESTION
+
+- **run_id**: `72478f77`
+- **entity_slug**: `walter-mark`
+- **jurisdiction**: `NY`
+- **source**: `NYSBOE`
+- **extract_label**: `https://data.ny.gov/resource/4j2b-6a2j.json`
+- **records_scanned**: `13`
+- **confirmed_count**: `0`
+- **probable_count**: `0`
+- **uncertain_count**: `13`
+- **snapshot_path**: `data/snapshots/2026-12-03T15-23-24Z__72478f77.db`
+- **notes**: scanned=13
